@@ -4,6 +4,8 @@ Parse resumes (PDF/DOCX) into structured data, then match candidates against job
 descriptions using semantic similarity and skill-gap analysis. FastAPI + PostgreSQL
 backend, React (Recharts) frontend.
 
+![Resume Matcher — fit score, skill-gap breakdown, and a skill-overlap radar](docs/screenshot.jpg)
+
 - **Parser** (`app/services/parser.py`) — PyMuPDF for PDFs, python-docx for DOCX,
   then structured extraction (name, email, phone, skills, experience, education,
   summary) validated with **Pydantic**.
